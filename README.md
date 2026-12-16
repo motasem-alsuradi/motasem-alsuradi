@@ -91,9 +91,10 @@ I also have experience with Angular and TypeScript, enabling me to contribute to
 
 ## ![Education](./assets/sections/education.png)
 
-**Bachelor of Science in Computer Science**
+**Bachelor of Science in Computer Science**  
+Yarmouk University | Irbid, Jordan | Graduated February 2024
 
-Yarmouk University | Irbid, Jordan
+**Graduation Project:** Online Examination System with Integrated Face Detection
 
 ## ![Let's Connect](./assets/sections/contact.png)
 
