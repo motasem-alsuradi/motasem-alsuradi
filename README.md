@@ -97,9 +97,6 @@ Yarmouk University | Irbid, Jordan
 
 ## ![Let's Connect](./assets/sections/contact.png)
 
-I'm interested in connecting with software engineers, sharing technical knowledge, and exploring new professional opportunities.
-
 [![LinkedIn](./assets/badges/contact-linkedin.png)](https://linkedin.com/in/motasem-alsuradi)
 [![Email](./assets/badges/contact-email.png)](mailto:motasemalsuradi@gmail.com)
-
-*Engineering reliable solutions through clean code, continuous improvement, and practical problem-solving.*
+**Phone:** +962 79 72 22 917
