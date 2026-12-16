@@ -24,8 +24,8 @@ I also have experience with Angular and TypeScript, enabling me to contribute to
 ![C#](./assets/badges/csharp.png)
 ![.NET](./assets/badges/dotnet.png)
 ![ASP.NET Core (MVC & API)](./assets/badges/asp-net-core-mvc-api.png)
-![EF Core](./assets/badges/ef-core.png)
 ![LINQ](./assets/badges/linq.png)
+![EF Core](./assets/badges/ef-core.png)
 
 ### Frontend Development
 
