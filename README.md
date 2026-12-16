@@ -56,7 +56,7 @@ I also have experience with Angular and TypeScript, enabling me to contribute to
 
 ### Software Engineer | BEYE Group
 
-**March 2025 – December 2026**
+**March 2025 – Present**
 
 - Developed new features and enhanced existing modules in an enterprise Inspection Management System used by the Central Bank of Jordan.
 - Improved business workflows and interactive application functionality using JavaScript, jQuery, and AJAX.
