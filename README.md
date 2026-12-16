@@ -99,4 +99,4 @@ Yarmouk University | Irbid, Jordan
 
 [![LinkedIn](./assets/badges/contact-linkedin.png)](https://linkedin.com/in/motasem-alsuradi)
 [![Email](./assets/badges/contact-email.png)](mailto:motasemalsuradi@gmail.com)
-**Phone:** +962 79 72 22 917
+![Phone +962 79 72 22 917](./assets/badges/contact-phone.png)
