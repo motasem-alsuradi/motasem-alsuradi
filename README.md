@@ -24,7 +24,6 @@ I also have experience with Angular and TypeScript, enabling me to contribute to
 ![C#](./assets/badges/csharp.png)
 ![.NET](./assets/badges/dotnet.png)
 ![ASP.NET Core (MVC & API)](./assets/badges/asp-net-core-mvc-api.png)
-![Entity Framework](./assets/badges/entity-framework.png)
 ![EF Core](./assets/badges/ef-core.png)
 ![LINQ](./assets/badges/linq.png)
 
@@ -102,6 +101,5 @@ I'm interested in connecting with software engineers, sharing technical knowledg
 
 [![LinkedIn](./assets/badges/contact-linkedin.png)](https://linkedin.com/in/motasem-alsuradi)
 [![Email](./assets/badges/contact-email.png)](mailto:motasemalsuradi@gmail.com)
-[![GitHub](./assets/badges/contact-github.png)](https://github.com/motasem-alsuradi)
 
 *Engineering reliable solutions through clean code, continuous improvement, and practical problem-solving.*
